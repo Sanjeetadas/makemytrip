@@ -1,0 +1,116 @@
+/* Apply Lato Font Everywhere */
+.navbar {
+  font-family: 'Lato', sans-serif;
+  width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+}
+
+/* TOP BAR */
+.nav-top {
+  background: #ffffff;
+  padding: 12px 0;
+}
+
+.logo {
+  width: 113px;
+  cursor: pointer;
+}
+
+.nav-top-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.mybiz-box {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.biz-title { font-weight: 900; font-size: 14px; color: #4a4a4a; }
+.biz-sub { font-size: 11px; color: #9b9b9b; }
+
+.login-btn {
+  background: linear-gradient(93deg, #53b2fe, #065af3);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 900;
+  font-size: 13px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 1px 7px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+/* BOTTOM BAR (THE ICONS) */
+.nav-bottom {
+  background: #ffffff;
+  box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 5;
+  border-top: 1px solid #f2f2f2;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  width: 100%;
+  justify-content: space-between; /* Spreads them out like the real site */
+  padding: 15px 0;
+  margin: 0;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  color: #4a4a4a;
+  transition: all 0.2s ease;
+  position: relative;
+  min-width: 80px;
+}
+
+.icon-circle {
+  font-size: 32px; /* Bigger Icon Size */
+  margin-bottom: 8px;
+  transition: transform 0.2s;
+}
+
+.nav-item .text {
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Blue Highlighting */
+.nav-item.active, .nav-item:hover {
+  color: #008cff;
+}
+
+.nav-item.active .icon-circle {
+  transform: scale(1.1);
+}
+
+.nav-item.active::after {
+  content: "";
+  position: absolute;
+  bottom: -15px;
+  width: 100%;
+  height: 4px;
+  background-color: #008cff;
+  border-radius: 4px 4px 0 0;
+}
